@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="static/css/style2.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>Registration Page</h2>
+    <form action="">
+        <label for="fname">first name</label>
+        <input type="text" id="fname" name="fname"required placeholder="enter first name"><br><br>
+        <label for="lname">last name</label>
+        <input type="text" id="lname" name="lname" required placeholder="enter last name"><br><br>
+        <label for="email">Email Address</label>
+        <input type="email" name="email" id="email" required placeholder="enter email address"><br><br>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+        <label for="pass">Password</label>
+        <input type="password" name="pass" id="pass" required><br><br>
+        <label for="female">female</label>
+        <input type="radio" id="female" name="gender"><br><br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="gender" required><br><br>
+        <label for="custom">Custom</label>
+        <input type="radio" id="custom" name="gender"><br><br>
+        <label for="course">Course</label>
+        <select name="course" id="course">
+            <option value="js">Javascript</option>
+            <option value="ds">Datascience</option>
+            <option value="cs">Cybersecurity</option>
+            <option value="rj">Reactjs</option>
+            <option value="dev">Devops</option>
+        </select><br><br>
+        <label for="upload">Upload Picture</label>
+        <input type="file" name="upload" id="upload"><br><br>
+
+
+        <input type="submit" value="REGISTER">
+    </form>
+
+    
+</body>
+</html>

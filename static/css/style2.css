@@ -1,0 +1,39 @@
+.fruits {
+    color: black;
+    border: 2px solid black;
+    background-color: bisque;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.football {
+    color: white;
+    border: 2px solid black;
+    background-color: red;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+#computers {
+    color: white;
+    border: 2px solid black;
+    background-color: purple;
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+#fruits {
+    color: black;
+    border: 2px solid black;
+    background-color: rgb(255, 153, 0);
+    padding: 15px;
+    margin: 15px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.video{
+    text-align: center;
+}
